@@ -143,7 +143,3 @@ dmypy.json
 .Trashes
 ehthumbs.db
 Thumbs.db
-
-# Temporary files
-*.tmp
-*.temp

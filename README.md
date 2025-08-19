@@ -2,15 +2,15 @@
 
 A comprehensive statistical analysis project investigating which factors influence ant attraction to sandwiches.
 
-## 📊 Project Overview
+## Project Overview
 
 This project analyzes experimental data to determine how different sandwich components (bread type, toppings, and butter) affect ant attraction. The analysis includes descriptive statistics, visualizations, ANOVA testing, and post-hoc analyses.
 
-## 🎯 Research Question
+## Research Question
 
 **Which sandwich factors most significantly influence ant attraction?**
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Statistical report/
@@ -19,7 +19,7 @@ Statistical report/
 └── README.md          # Project documentation
 ```
 
-## 📈 Key Findings
+## Key Findings
 
 ### Statistical Significance
 - **Topping** has the strongest effect (p < 0.001, η² = 0.345)
@@ -43,7 +43,7 @@ Statistical report/
 3. Multi Grain: 43.00 ants
 4. White: 42.25 ants
 
-## 🔬 Methodology
+## Methodology
 
 ### Data Collection
 - **Sample Size**: 48 observations
@@ -69,12 +69,7 @@ statsmodels     # Advanced statistical modeling
 numpy           # Numerical computations
 ```
 
-### Installation
-```bash
-pip install pandas matplotlib seaborn scipy statsmodels numpy
-```
-
-## 📊 Data Dictionary
+## Data Dictionary
 
 | Variable | Type | Description | Values |
 |----------|------|-------------|---------|
@@ -83,25 +78,8 @@ pip install pandas matplotlib seaborn scipy statsmodels numpy
 | `topping` | Categorical | Sandwich filling | Ham and gherkins, Peanut butter, Yeast spread |
 | `butter` | Binary | Whether butter was applied | yes, no |
 
-## 🚀 Getting Started
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/sandwich-ant-analysis.git
-   cd sandwich-ant-analysis
-   ```
-
-2. **Install dependencies**
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. **Run the analysis**
-   ```bash
-   jupyter notebook main.ipynb
-   ```
-
-## 📋 Analysis Steps
+## Analysis Steps
 
 1. **Data Loading and Exploration**
    - Load CSV data
@@ -126,24 +104,12 @@ pip install pandas matplotlib seaborn scipy statsmodels numpy
    - Eta-squared calculations
    - Effect size interpretation
 
-## 📝 Conclusions
+## Conclusions
 
 1. **Topping is the most important factor** - Ham and gherkins attract significantly more ants than other toppings
 2. **Butter increases attraction** - Sandwiches with butter attract ~10 more ants on average
 3. **Bread type has minimal impact** - No significant differences between bread types
 
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍🔬 Author
-
-[Your Name] - Statistical Analysis Project
-
----
-
-*This project demonstrates comprehensive statistical analysis techniques including ANOVA, post-hoc testing, and effect size calculations.*
